@@ -7,7 +7,7 @@ public class Main {
     public static void main(String[] args) {
 
         ClienteDAO dao = new ClienteDAO();
-        Cliente cliente = dao.buscarPorCedula("9999999999");
+        Cliente cliente = dao.buscarPorCedula("99asdas999999");
 
         if (cliente == null) {
             System.out.println("Cliente no encontrado");
